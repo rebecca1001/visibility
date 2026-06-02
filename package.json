@@ -1,0 +1,11 @@
+{
+  "name": "strategically-page-render",
+  "version": "1.0.0",
+  "description": "Headless-Chromium page render service for AI visibility audits",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": {
+    "express": "^4.19.2",
+    "playwright": "^1.48.0"
+  }
+}
